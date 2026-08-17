@@ -3,7 +3,7 @@
 import { FaWhatsapp } from "react-icons/fa";
 
 const WhatsAppButton = () => {
-  const phoneNumber = "+918585980880"; // Replace with your WhatsApp number
+  const phoneNumber = "918585980880"; // Replace with your WhatsApp number
 
   return (
     <>
